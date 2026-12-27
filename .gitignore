@@ -1,0 +1,45 @@
+# Built from resourcepack/ and world/
+/dist/
+/build/
+/world/resources.zip
+/tests-local/
+**/.migration/
+# Keep only the archived migration scripts in Git
+/migration/*
+!/migration/tools/
+!/migration/README.md
+# Never commit runtime state from an accidentally opened world
+/world/playerdata/
+/world/players/
+/world/stats/
+/world/advancements/
+/world/uid.dat
+/world/level.dat_old
+/world/level*.dat_new
+/world/session.lock
+/world/data/fabricRegistry.dat.[0-9]*
+/world/data/*.dat_old
+/world/backups/
+/world/logs/
+/world/crash-reports/
+/world/xaeromap.txt
+/server/
+/logs/
+/crash-reports/
+/backups/
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.vs/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+
+# Local documentation and agent instructions
+/docs/
+/AGENTS.md
+/agent.md

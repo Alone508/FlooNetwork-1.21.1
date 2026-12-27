@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/cracked_stone_bricks",
+        "weight": 88
+      },
+      {
+        "model": "minecraft:block/floo_aging/fracture",
+        "y": 0,
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/floo_aging/fracture",
+        "y": 90,
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/floo_aging/fracture_reverse",
+        "y": 0,
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/floo_aging/fracture_reverse",
+        "y": 90,
+        "weight": 3
+      }
+    ]
+  }
+}

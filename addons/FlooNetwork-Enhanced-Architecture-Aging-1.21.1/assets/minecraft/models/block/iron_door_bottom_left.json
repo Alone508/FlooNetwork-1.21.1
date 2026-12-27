@@ -1,0 +1,127 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "rust": "block/floo_aging/rust",
+    "bottom": "block/iron_door_bottom",
+    "particle": "#bottom"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        3,
+        1.375,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rust",
+          "uv": [
+            3,
+            10,
+            0,
+            11.375
+          ],
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#rust",
+          "uv": [
+            0,
+            10,
+            3,
+            11.375
+          ],
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#rust",
+          "uv": [
+            16,
+            10,
+            0,
+            11.375
+          ]
+        },
+        "west": {
+          "texture": "#rust",
+          "uv": [
+            0,
+            10,
+            16,
+            11.375
+          ],
+          "cullface": "west"
+        },
+        "down": {
+          "uv": [
+            16,
+            13,
+            0,
+            16
+          ],
+          "texture": "#rust",
+          "cullface": "down",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        1.375,
+        0
+      ],
+      "to": [
+        3,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bottom",
+          "uv": [
+            3,
+            0,
+            0,
+            14.625
+          ],
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#bottom",
+          "uv": [
+            0,
+            0,
+            3,
+            14.625
+          ],
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#bottom",
+          "uv": [
+            16,
+            0,
+            0,
+            14.625
+          ]
+        },
+        "west": {
+          "texture": "#bottom",
+          "uv": [
+            0,
+            0,
+            16,
+            14.625
+          ],
+          "cullface": "west"
+        }
+      }
+    }
+  ]
+}

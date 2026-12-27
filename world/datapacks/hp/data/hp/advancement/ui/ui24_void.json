@@ -1,0 +1,54 @@
+{
+  "display": {
+    "show_toast": false,
+    "announce_to_chat": false,
+    "icon": {
+      "id": "minecraft:golden_hoe",
+      "components": {
+        "minecraft:damage": 32,
+        "minecraft:unbreakable": {
+          "show_in_tooltip": false
+        },
+        "minecraft:hide_additional_tooltip": {},
+        "minecraft:enchantments": {
+          "levels": {},
+          "show_in_tooltip": false
+        },
+        "minecraft:attribute_modifiers": {
+          "modifiers": [
+            {
+              "type": "minecraft:generic.attack_damage",
+              "amount": 0.0,
+              "id": "minecraft:base_attack_damage",
+              "operation": "add_value",
+              "slot": "mainhand"
+            },
+            {
+              "type": "minecraft:generic.attack_speed",
+              "amount": -3.0,
+              "id": "minecraft:base_attack_speed",
+              "operation": "add_value",
+              "slot": "mainhand"
+            }
+          ],
+          "show_in_tooltip": false
+        },
+        "minecraft:custom_data": {
+          "qDetect": true
+        }
+      }
+    },
+    "title": {
+      "translate": ""
+    },
+    "description": {
+      "translate": ""
+    }
+  },
+  "parent": "hp:ui/ui23",
+  "criteria": {
+    "ui9": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

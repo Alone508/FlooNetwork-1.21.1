@@ -1,0 +1,7 @@
+# Keep maps, function files and resource assets byte-identical across checkouts.
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.sha256 text eol=lf
+/world/** -text
+/resourcepack/** -text

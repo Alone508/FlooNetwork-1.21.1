@@ -1,0 +1,146 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/dirt",
+        "weight": 70,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/dirt",
+        "weight": 70,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/dirt",
+        "weight": 70,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/dirt",
+        "weight": 70,
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/floo_ground/litter_0",
+        "weight": 5,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/floo_ground/litter_0",
+        "weight": 5,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/floo_ground/litter_0",
+        "weight": 5,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/floo_ground/litter_0",
+        "weight": 5,
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/floo_ground/litter_1",
+        "weight": 5,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/floo_ground/litter_1",
+        "weight": 5,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/floo_ground/litter_1",
+        "weight": 5,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/floo_ground/litter_1",
+        "weight": 5,
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/floo_ground/litter_2",
+        "weight": 4,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/floo_ground/litter_2",
+        "weight": 4,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/floo_ground/litter_2",
+        "weight": 4,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/floo_ground/litter_2",
+        "weight": 4,
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/floo_ground/root_0",
+        "weight": 5,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/floo_ground/root_0",
+        "weight": 5,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/floo_ground/root_0",
+        "weight": 5,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/floo_ground/root_0",
+        "weight": 5,
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/floo_ground/root_1",
+        "weight": 4,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/floo_ground/root_1",
+        "weight": 4,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/floo_ground/root_1",
+        "weight": 4,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/floo_ground/root_1",
+        "weight": 4,
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/floo_ground/shingle",
+        "weight": 7,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/floo_ground/shingle",
+        "weight": 7,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/floo_ground/shingle",
+        "weight": 7,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/floo_ground/shingle",
+        "weight": 7,
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+# Setup the classroom with the cat and hide the normal mcGonagall
+summon area_effect_cloud ~ ~ ~ {Radius:0.0f,Duration:1000,Particle:{type:"minecraft:block",block_state:{Name:"minecraft:air"}},Tags:[chunkLoader]}
+execute as @e[tag=chunkLoader,limit=1,sort=nearest] at @s run spreadplayers 664 8 1 1 false @s
+execute as @e[tag=chunkLoader,limit=1,sort=nearest] at @s run spreadplayers 664 24 1 1 false @s
+
+execute as @e[tag=flyingLessonNPC] at @s run tp @s ~ ~-500 ~
+kill @e[tag=flyingLessonNPC]
+
+execute as @e[tag=chunkLoader,limit=1,sort=nearest] at @s run spreadplayers 680 24 1 1 false @s
+
+summon minecraft:villager 677.28 53.00 24.09 {HurtByTimestamp:0,attributes:[{id:"minecraft:generic.max_health",base:20.0d},{id:"minecraft:generic.knockback_resistance",base:1.0d},{id:"minecraft:generic.movement_speed",base:0.0d},{id:"minecraft:generic.armor",base:0.0d},{id:"minecraft:generic.armor_toughness",base:0.0d},{id:"minecraft:generic.follow_range",base:16.0d}],Riches:0,Invulnerable:1b,FallFlying:0b,ForcedAge:0,PortalCooldown:0,AbsorptionAmount:0.0f,FallDistance:0.0f,DeathTime:0s,HandDropChances:[0.085f,0.085f],PersistenceRequired:1b,Tags:["flyingStartNPC","npc","genericAdult","NPCStore","uncommonHead","hover","useVillagerScaleOnHead","witch","glowable","convNPC","interactable","restorable"],Age:0,Motion:[0.0d,0.0d,0.0d],Leashed:0b,Health:20.0f,Silent:1b,LeftHanded:0b,Air:300s,OnGround:1b,Offers:{Recipes:[]},Glowing:0b,NoAI:1b,Rotation:[61.0f,1.0f],HandItems:[{},{}],ArmorDropChances:[0.085f,0.085f,0.085f,0.085f],Fire:0s,ArmorItems:[{},{},{},{id:"minecraft:stone_hoe",count:1,components:{"minecraft:damage":87,"minecraft:unbreakable":{},"minecraft:custom_data":{npcHead:134,lerp3End:0,npcRotX:1,npcRotY:61,lerp2Increment:0,lerp2Time:0,lerp3Start:163,lerp3Current:0,house:2,lerp2Current:0,lerp2Start:-6,lerp3Increment:0,lerp3Time:0,conv:37,lerp2End:0}}}],CanPickUpLoot:1b,HurtTime:0s,CareerLevel:1,Career:0,Inventory:[],Willing:0b,VillagerData:{profession:"minecraft:nitwit"}}
+summon minecraft:zombified_piglin 676.42 53.00 22.92 {HurtByTimestamp:0,attributes:[{id:"minecraft:generic.max_health",base:20.0d},{id:"minecraft:generic.knockback_resistance",base:1.0d},{id:"minecraft:generic.movement_speed",base:0.0d},{id:"minecraft:generic.armor",base:2.0d},{id:"minecraft:generic.armor_toughness",base:0.0d},{id:"minecraft:generic.follow_range",base:35.0d},{id:"minecraft:generic.attack_damage",base:5.0d},{id:"minecraft:zombie.spawn_reinforcements",base:0.0d}],Invulnerable:1b,FallFlying:0b,PortalCooldown:0,AbsorptionAmount:0.0f,InWaterTime:-1,FallDistance:0.0f,DeathTime:0s,HandDropChances:[0.0f,0.0f],PersistenceRequired:1b,Tags:["flyingStartNPC","npc","hover","editInteractable","student","useZombieScaleOnHead","genericStudent","studentWithoutRobe","restorable"],Anger:0s,Motion:[0.0d,0.0d,0.0d],Leashed:0b,Health:20.0f,HurtBy:"",Silent:1b,LeftHanded:0b,Air:300s,OnGround:1b,NoAI:1b,Rotation:[20.0f,2.0f],HandItems:[{id:"minecraft:stone_shovel",count:1,components:{"minecraft:damage":117,"minecraft:unbreakable":{}}},{id:"minecraft:stone_shovel",count:1,components:{"minecraft:damage":116,"minecraft:unbreakable":{}}}],ArmorDropChances:[0.085f,0.085f,0.085f,0.085f],CanBreakDoors:0b,Fire:0s,ArmorItems:[{},{id:"minecraft:leather_leggings",count:1,components:{"minecraft:dyed_color":16735744}},{},{id:"minecraft:diamond_shovel",count:1,components:{"minecraft:damage":1536,"minecraft:unbreakable":{},"minecraft:custom_data":{npcHead:13,npcRotX:2,npcRotY:20,clothesSlot2ID:0,npcArms:12,clothesSlot3ID:1,house:1}}}],CanPickUpLoot:0b,HurtTime:0s,DrownedConversionTime:-1}
+
+# Reset score
+scoreboard players set resetFlyingClass global 0
+scoreboard players set flyingClassIsSetUp global 0
+
+kill @e[tag=chunkLoader]

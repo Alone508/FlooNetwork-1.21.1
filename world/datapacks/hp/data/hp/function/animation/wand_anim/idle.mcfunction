@@ -1,0 +1,5 @@
+execute as @s[scores={animState=0}] run item replace entity @s hotbar.0 with minecraft:iron_sword[minecraft:damage=251,minecraft:unbreakable={show_in_tooltip:false},minecraft:custom_name="{\"text\":\"Wand \",\"color\":\"gold\",\"bold\":true}",minecraft:attribute_modifiers={modifiers:[{id:"minecraft:771198da-330f-4dbf-b87a-833cc000a4ac",amount:10,operation:"add_multiplied_total",type:"minecraft:generic.attack_damage"},{id:"minecraft:771198da-330f-4dbf-b87a-833cc000a4ac",amount:-99999,operation:"add_value",type:"minecraft:generic.attack_speed"}],show_in_tooltip:false},minecraft:hide_additional_tooltip={},minecraft:enchantments={levels:{},show_in_tooltip:false},minecraft:custom_data={qDetect:1b}]
+execute as @s[scores={animState=1}] run function hp:animation/wand_anim/idle_state1
+execute as @s[scores={animState=2}] run function hp:animation/wand_anim/idle_state2
+execute as @s[scores={animState=3}] run function hp:animation/wand_anim/idle_state3
+execute as @s[scores={animState=4}] run function hp:animation/wand_anim/idle_state4

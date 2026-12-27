@@ -1,0 +1,2 @@
+summon silverfish ~ ~ ~ {Tags:["murtlapCreature","murtlapCreatureIsBeingSummoned","creature"],PersistenceRequired:1b,ArmorItems:[{},{},{},{id:"minecraft:golden_hoe",count:1,components:{"minecraft:damage":32,"minecraft:unbreakable":{}}}],Team:"Creature",attributes:[{id:"minecraft:generic.max_health",base:15},{id:"minecraft:generic.follow_range",base:100},{id:"minecraft:generic.attack_damage",base:10},{id:"minecraft:generic.movement_speed",base:0.3}],Health:15f}
+execute as @e[tag=murtlapCreatureIsBeingSummoned,limit=1,sort=nearest] run function hp:creatures/setup_health

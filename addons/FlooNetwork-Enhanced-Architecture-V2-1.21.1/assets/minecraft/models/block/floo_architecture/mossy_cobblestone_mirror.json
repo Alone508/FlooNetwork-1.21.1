@@ -1,0 +1,83 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "rock": "block/mossy_cobblestone",
+    "particle": "#rock"
+  },
+  "elements": [
+    {
+      "from": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "to": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rock",
+          "uv": [
+            16.0,
+            0.0,
+            0.0,
+            16.0
+          ],
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#rock",
+          "uv": [
+            16.0,
+            0.0,
+            0.0,
+            16.0
+          ],
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#rock",
+          "uv": [
+            16.0,
+            0.0,
+            0.0,
+            16.0
+          ],
+          "cullface": "west"
+        },
+        "east": {
+          "texture": "#rock",
+          "uv": [
+            16.0,
+            0.0,
+            0.0,
+            16.0
+          ],
+          "cullface": "east"
+        },
+        "up": {
+          "texture": "#rock",
+          "uv": [
+            16.0,
+            0.0,
+            0.0,
+            16.0
+          ],
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#rock",
+          "uv": [
+            16.0,
+            0.0,
+            0.0,
+            16.0
+          ],
+          "cullface": "down"
+        }
+      }
+    }
+  ]
+}

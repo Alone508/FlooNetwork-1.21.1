@@ -1,0 +1,44 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/chiseled_stone_bricks",
+        "weight": 34
+      },
+      {
+        "model": "minecraft:block/floo_architecture/chiseled_stone_bricks_mirror",
+        "weight": 18
+      },
+      {
+        "model": "minecraft:block/floo_architecture/chiseled_stone_bricks_relief",
+        "weight": 16,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/floo_architecture/chiseled_stone_bricks_relief",
+        "weight": 16,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/floo_aging/moss",
+        "y": 0,
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/floo_aging/moss",
+        "y": 90,
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/floo_aging/moss_reverse",
+        "y": 0,
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/floo_aging/moss_reverse",
+        "y": 90,
+        "weight": 4
+      }
+    ]
+  }
+}

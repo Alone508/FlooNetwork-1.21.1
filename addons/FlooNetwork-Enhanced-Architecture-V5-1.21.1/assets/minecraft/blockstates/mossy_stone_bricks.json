@@ -1,0 +1,44 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/mossy_stone_bricks",
+        "weight": 62
+      },
+      {
+        "model": "minecraft:block/floo_architecture/mossy_stone_bricks_mirror",
+        "weight": 18
+      },
+      {
+        "model": "minecraft:block/floo_architecture/mossy_stone_bricks_relief",
+        "weight": 6,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/floo_architecture/mossy_stone_bricks_relief",
+        "weight": 6,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/floo_aging/rain",
+        "y": 0,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/floo_aging/rain",
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/floo_aging/rain_reverse",
+        "y": 0,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/floo_aging/rain_reverse",
+        "y": 90,
+        "weight": 2
+      }
+    ]
+  }
+}

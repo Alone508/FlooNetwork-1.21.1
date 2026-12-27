@@ -1,0 +1,190 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "minecraft:block/smooth_stone_slab",
+        "weight": 52,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/smooth_stone_slab",
+        "weight": 52,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/smooth_stone_slab",
+        "weight": 52,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/smooth_stone_slab",
+        "weight": 52,
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_pair",
+        "weight": 32,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_pair",
+        "weight": 32,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_pair",
+        "weight": 32,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_pair",
+        "weight": 32,
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_offset",
+        "weight": 16,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_offset",
+        "weight": 16,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_offset",
+        "weight": 16,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_offset",
+        "weight": 16,
+        "y": 270
+      }
+    ],
+    "type=double": [
+      {
+        "model": "minecraft:block/smooth_stone_slab_double",
+        "weight": 52,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/smooth_stone_slab_double",
+        "weight": 52,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/smooth_stone_slab_double",
+        "weight": 52,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/smooth_stone_slab_double",
+        "weight": 52,
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_double_pair",
+        "weight": 32,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_double_pair",
+        "weight": 32,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_double_pair",
+        "weight": 32,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_double_pair",
+        "weight": 32,
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_double_offset",
+        "weight": 16,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_double_offset",
+        "weight": 16,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_double_offset",
+        "weight": 16,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_double_offset",
+        "weight": 16,
+        "y": 270
+      }
+    ],
+    "type=top": [
+      {
+        "model": "minecraft:block/smooth_stone_slab_top",
+        "weight": 52,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/smooth_stone_slab_top",
+        "weight": 52,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/smooth_stone_slab_top",
+        "weight": 52,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/smooth_stone_slab_top",
+        "weight": 52,
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_top_pair",
+        "weight": 32,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_top_pair",
+        "weight": 32,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_top_pair",
+        "weight": 32,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_top_pair",
+        "weight": 32,
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_top_offset",
+        "weight": 16,
+        "y": 0
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_top_offset",
+        "weight": 16,
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_top_offset",
+        "weight": 16,
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/floo_ground/smooth_stone_slab_top_offset",
+        "weight": 16,
+        "y": 270
+      }
+    ]
+  }
+}

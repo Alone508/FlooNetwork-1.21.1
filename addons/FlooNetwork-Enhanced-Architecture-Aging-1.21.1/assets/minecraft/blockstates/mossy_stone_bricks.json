@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/mossy_stone_bricks",
+        "weight": 92
+      },
+      {
+        "model": "minecraft:block/floo_aging/rain",
+        "y": 0,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/floo_aging/rain",
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/floo_aging/rain_reverse",
+        "y": 0,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/floo_aging/rain_reverse",
+        "y": 90,
+        "weight": 2
+      }
+    ]
+  }
+}

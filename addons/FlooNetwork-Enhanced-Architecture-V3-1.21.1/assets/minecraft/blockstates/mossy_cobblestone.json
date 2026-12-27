@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/mossy_cobblestone",
+        "weight": 82
+      },
+      {
+        "model": "minecraft:block/floo_architecture/mossy_cobblestone_mirror",
+        "weight": 18
+      }
+    ]
+  }
+}

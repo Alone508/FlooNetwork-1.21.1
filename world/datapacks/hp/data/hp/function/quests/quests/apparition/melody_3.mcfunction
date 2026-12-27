@@ -1,0 +1,19 @@
+execute if score apparitionMelody3 global matches 160 run playsound minecraft:block.note_block.chime master @a 8952 76 -32 5 0.8
+execute if score apparitionMelody3 global matches 141..160 run particle minecraft:dust{color:[0.25f,0.75f,0.25f],scale:1.25f} 8952 78 -32 0.1 0.1 0.1 1 10
+execute if score apparitionMelody3 global matches 140 run playsound minecraft:block.note_block.chime master @a 8952 76 -32 5 1
+execute if score apparitionMelody3 global matches 121..140 run particle minecraft:dust{color:[0.75f,0.25f,0.25f],scale:1.25f} 8952 78 -32 0.1 0.1 0.1 1 10
+execute if score apparitionMelody3 global matches 120 run playsound minecraft:block.note_block.chime master @a 8952 76 -32 5 0.9
+execute if score apparitionMelody3 global matches 101..120 run particle minecraft:dust{color:[1f,0.5f,0f],scale:1.25f} 8952 78 -32 0.1 0.1 0.1 1 10
+execute if score apparitionMelody3 global matches 100 run playsound minecraft:block.note_block.chime master @a 8952 76 -32 5 1
+execute if score apparitionMelody3 global matches 81..100 run particle minecraft:dust{color:[0.75f,0.25f,0.25f],scale:1.25f} 8952 78 -32 0.1 0.1 0.1 1 10
+execute if score apparitionMelody3 global matches 80 run playsound minecraft:block.note_block.chime master @a 8952 76 -32 5 0.7
+execute if score apparitionMelody3 global matches 61..80 run particle minecraft:dust{color:[0.5f,0.5f,1f],scale:1.25f} 8952 78 -32 0.1 0.1 0.1 1 10
+execute if score apparitionMelody3 global matches 60 run playsound minecraft:block.note_block.chime master @a 8952 76 -32 5 1
+execute if score apparitionMelody3 global matches 41..60 run particle minecraft:dust{color:[0.75f,0.25f,0.25f],scale:1.25f} 8952 78 -32 0.1 0.1 0.1 1 10
+execute if score apparitionMelody3 global matches 40 run playsound minecraft:block.note_block.chime master @a 8952 76 -32 5 0.8
+execute if score apparitionMelody3 global matches 21..40 run particle minecraft:dust{color:[0.25f,0.75f,0.25f],scale:1.25f} 8952 78 -32 0.1 0.1 0.1 1 10
+execute if score apparitionMelody3 global matches 20 run playsound minecraft:block.note_block.chime master @a 8952 76 -32 5 0.7
+execute if score apparitionMelody3 global matches 1..20 run particle minecraft:dust{color:[0.5f,0.5f,1f],scale:1.25f} 8952 78 -32 0.1 0.1 0.1 1 10
+
+# Direction
+execute unless score apparitionMelody3 global matches ..0 run scoreboard players remove apparitionMelody3 global 1

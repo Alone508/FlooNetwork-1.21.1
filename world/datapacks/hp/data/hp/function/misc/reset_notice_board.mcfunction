@@ -1,0 +1,2 @@
+execute store result entity @s ArmorItems[3].components."minecraft:damage" int 1 run scoreboard players set @s tmp 21
+execute store result entity @s ArmorItems[3].components."minecraft:custom_data".sessionID int 1 run scoreboard players operation @s sessionID = global sessionID

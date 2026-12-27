@@ -1,0 +1,3 @@
+summon minecraft:drowned ~ ~1 ~ {IsBaby:1b,Silent:1b,PersistenceRequired:1b,Team:"Creature",Health:20f,Tags:["undead","creature","grindylowCreature","grindylowCreatureIsBeingSummoned"],active_effects:[{id:"minecraft:invisibility",amplifier:1b,duration:100000000}],attributes:[{id:"minecraft:generic.max_health",base:20},{id:"minecraft:generic.attack_damage",base:20},{id:"minecraft:generic.follow_range",base:50}],ArmorItems:[{},{},{},{id:"minecraft:stone_sword",count:1,components:{"minecraft:damage":92,"minecraft:unbreakable":{}}}]}
+execute as @e[tag=grindylowCreatureIsBeingSummoned,limit=1,sort=nearest] run scoreboard players set @s animTest 0
+execute as @e[tag=grindylowCreatureIsBeingSummoned,limit=1,sort=nearest] run function hp:creatures/setup_health

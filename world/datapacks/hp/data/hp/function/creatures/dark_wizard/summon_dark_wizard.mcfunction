@@ -1,0 +1,2 @@
+summon evoker ~ ~ ~ {PersistenceRequired:1b,Team:"Creature",Silent:1b,ArmorItems:[{},{},{},{id:"minecraft:golden_hoe",count:1,components:{"minecraft:damage":32,"minecraft:unbreakable":{}}}],Tags:["creature","darkWizardCreature","darkWizardCreatureIsBeingSummoned"],attributes:[{id:"minecraft:generic.max_health",base:50},{id:"minecraft:generic.follow_range",base:60},{id:"minecraft:generic.attack_damage",base:50}],Health:20f,CanPickUpLoot:0b}
+execute as @e[tag=darkWizardCreatureIsBeingSummoned,limit=1,sort=nearest] run function hp:creatures/setup_health

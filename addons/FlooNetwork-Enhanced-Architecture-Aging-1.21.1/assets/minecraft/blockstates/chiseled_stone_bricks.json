@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/chiseled_stone_bricks",
+        "weight": 84
+      },
+      {
+        "model": "minecraft:block/floo_aging/moss",
+        "y": 0,
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/floo_aging/moss",
+        "y": 90,
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/floo_aging/moss_reverse",
+        "y": 0,
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/floo_aging/moss_reverse",
+        "y": 90,
+        "weight": 4
+      }
+    ]
+  }
+}

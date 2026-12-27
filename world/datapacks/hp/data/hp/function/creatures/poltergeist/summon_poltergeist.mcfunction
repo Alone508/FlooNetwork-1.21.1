@@ -1,0 +1,2 @@
+summon vex ~ ~ ~ {Tags:["creature","poltergeistCreature","poltergeistCreatureIsBeingSummoned"],attributes:[{id:"minecraft:generic.max_health",base:12},{id:"minecraft:generic.follow_range",base:60},{id:"minecraft:generic.attack_damage",base:20}],Health:12f,ArmorItems:[{},{},{},{id:"minecraft:golden_hoe",count:1,components:{"minecraft:damage":32,"minecraft:unbreakable":{}}}]}
+execute as @e[tag=poltergeistCreatureIsBeingSummoned,limit=1,sort=nearest] run function hp:creatures/setup_health
