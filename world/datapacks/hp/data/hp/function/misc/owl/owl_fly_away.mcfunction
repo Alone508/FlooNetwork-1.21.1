@@ -18,7 +18,7 @@ execute as @s[scores={animTest=163}] at @s run playsound minecraft:custom.creatu
 
 
 # Animation
-execute as @s[scores={animTest=1}] store result entity @s ArmorItems[3].components."minecraft:custom_data".Unbreakable int 1 run scoreboard players set @s tmp 1
+execute as @s[scores={animTest=1}] run data modify entity @s ArmorItems[3].components."minecraft:unbreakable" set value {}
 execute as @s[scores={animTest=1}] store result entity @s ArmorItems[3].components."minecraft:damage" int 1 run scoreboard players set @s tmp 32
 execute as @s[scores={animTest=6}] store result entity @s ArmorItems[3].components."minecraft:damage" int 1 run scoreboard players set @s tmp 26
 execute as @s[scores={animTest=8}] store result entity @s ArmorItems[3].components."minecraft:damage" int 1 run scoreboard players set @s tmp 25
@@ -112,7 +112,7 @@ execute as @s[scores={animTest=167}] store result entity @s ArmorItems[3].compon
 execute as @s[scores={animTest=169}] store result entity @s ArmorItems[3].components."minecraft:damage" int 1 run scoreboard players set @s tmp 7
 execute as @s[scores={animTest=171}] store result entity @s ArmorItems[3].components."minecraft:damage" int 1 run scoreboard players set @s tmp 13
 execute as @s[scores={animTest=173}] store result entity @s ArmorItems[3].components."minecraft:damage" int 1 run scoreboard players set @s tmp 3
-execute as @s[scores={animTest=170}] store result entity @s ArmorItems[3].components."minecraft:custom_data".Unbreakable int 1 run scoreboard players set @s tmp 0
+execute as @s[scores={animTest=170}] run data remove entity @s ArmorItems[3].components."minecraft:unbreakable"
 execute as @s[scores={animTest=170}] store result entity @s ArmorItems[3].components."minecraft:damage" int 1 run scoreboard players set @s tmp 2
 
 
