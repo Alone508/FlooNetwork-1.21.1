@@ -12,6 +12,8 @@ tag @s remove playerIsInvisible
 effect clear @s minecraft:invisibility
 
 tag @s remove doNotAffectPlayer
+tag @s remove cutsceneLevitate
+execute if entity @s[tag=hasCutsceneLevitate] run function hp:cutscenes/unlock_camera
 tag @s remove inCutScene
 tag @s remove inProperCutScene
 tag @s remove cutsceneSlave

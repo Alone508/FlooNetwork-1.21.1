@@ -24,3 +24,7 @@ execute as @a[tag=hpUiLocked,tag=!hpUiHeld] run attribute @s minecraft:generic.g
 execute as @a[tag=hpUiLocked,tag=!hpUiHeld] run attribute @s minecraft:generic.jump_strength modifier remove hp:ui_lock
 tag @a[tag=hpUiLocked,tag=!hpUiHeld] remove hpUiLocked
 tag @a[tag=hpUiHeld] remove hpUiHeld
+
+# Release stale camera locks if the player wrapper stopped refreshing them.
+execute as @a[tag=hpCutsceneLocked,tag=!hpCutsceneHeld] run function hp:cutscenes/unlock_camera
+tag @a[tag=hpCutsceneHeld] remove hpCutsceneHeld

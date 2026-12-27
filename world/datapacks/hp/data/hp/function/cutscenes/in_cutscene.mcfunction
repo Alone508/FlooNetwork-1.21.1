@@ -63,12 +63,9 @@ scoreboard players remove @s[tag=cutSceneFadeOut,tag=fastFade] cutSceneFade 2
 tag @s[tag=cutSceneFadeIn,scores={cutSceneFade=21..}] remove cutSceneFadeIn
 tag @s[tag=cutSceneFadeOut,scores={cutSceneFade=..0}] remove cutSceneFadeOut
 
-effect give @s[tag=cutsceneLevitate,tag=!hasCutsceneLevitate] minecraft:levitation 999999 255 true
-tag @s[tag=cutsceneLevitate,tag=!hasCutsceneLevitate] add isLevitating
-tag @s[tag=cutsceneLevitate,tag=!hasCutsceneLevitate] add hasCutsceneLevitate
-effect clear @s[tag=!cutsceneLevitate,tag=hasCutsceneLevitate] minecraft:levitation
-tag @s[tag=!cutsceneLevitate,tag=hasCutsceneLevitate] remove hasCutsceneLevitate
-tag @s[tag=!cutsceneLevitate,tag=hasCutsceneLevitate] remove isLevitating
+execute if entity @s[tag=inCutScene,tag=cutsceneLevitate,tag=!hpCutsceneLocked] run function hp:cutscenes/lock_camera
+tag @s[tag=hpCutsceneLocked,tag=cutsceneLevitate] add hpCutsceneHeld
+execute if entity @s[tag=!cutsceneLevitate,tag=hasCutsceneLevitate] run function hp:cutscenes/unlock_camera
 
 effect give @s[tag=cutsceneZoom,tag=!hasCutsceneSlowness] minecraft:slowness 999999 3 true
 tag @s[tag=cutsceneZoom,tag=!hasCutsceneSlowness] add hasCutsceneSlowness
