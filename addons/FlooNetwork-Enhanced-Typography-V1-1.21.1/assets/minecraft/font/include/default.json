@@ -1,0 +1,14 @@
+{
+  "providers": [
+    {
+      "type": "minecraft:ttf",
+      "file": "floo:typography/regular.ttf",
+      "size": 8.0,
+      "oversample": 8.0,
+      "shift": [
+        0,
+        0
+      ]
+    }
+  ]
+}

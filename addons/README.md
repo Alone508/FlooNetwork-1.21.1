@@ -1,12 +1,12 @@
 # FlooNetwork 附加资源包指南
 
-适用于 Minecraft Java 1.21.1，资源包格式 34。这里的 20 个 ZIP 是不同版本、合集和分项，均依赖 The Floo Network 地图资源。
+适用于 Minecraft Java 1.21.1，资源包格式 34。这里的 21 个 ZIP 是不同版本、合集和分项，均依赖 The Floo Network 地图资源。
 
 **推荐组合**　保留地图内置资源包，启用建筑 V5、茂盛树叶和植被增强。想让深棕砖墙也有变化，可再加粉色陶瓦预览。
 
 把选中的 ZIP 原样放入客户端 resourcepacks 文件夹，在游戏的资源包菜单启用。无需解压或替换存档中的 resources.zip。若要恢复原貌，停用这些附加包。
 
-[查看全部封面](preview.png) · 点击下表包名打开对应 ZIP。文件数依次为方块状态 / 模型 / 新增贴图，不含封面。数字为 0 的项目可复用地图或原版资源。
+[查看首批 20 张封面](preview.png) · 点击下表包名打开对应 ZIP。文件数依次为方块状态 / 模型 / 新增贴图，不含封面。数字为 0 的项目可复用地图或原版资源。
 
 ## 独立增强包
 
@@ -60,3 +60,11 @@
 ## 实景观察与开发记录
 
 [建筑 V1–V5 与测试坐标](../docs/RESOURCE-ARCHITECTURE.md) · [植被测试坐标](../docs/RESOURCE-VEGETATION.md) · [优化计划与陶瓦预览](../docs/RESOURCE-PLAN.md)
+
+## 英文高清字体 V1
+
+[Enhanced Typography V1](FlooNetwork-Enhanced-Typography-V1-1.21.1.zip) 可与建筑及植被包搭配。启用地图资源包与本包，关闭“强制使用统一字体”，暂时停用其他默认字体包。关闭本包即可恢复。主菜单封面沿用地图 H 图标。
+
+- 取自 [Faithful Resource Pack 的 Faithful32xRegular.otf](https://github.com/Faithful-Resource-Pack/Branding/tree/main/font)。原件为 CFF，针对 1.21.1 转为 TrueType 并改名 Floo Text V1，保留 SIL OFL 1.1 许可及署名。原文件 SHA-256 为 2cb1bfc300f7ed3df08dccb7359b554ed091e2f6733cb820dce28b7c9e6cfecb。
+- 仅在 minecraft:include/default 添加一个字体提供器。逻辑字号 8，8 倍采样。覆盖 52 个英文字母和 10 个数字，校正数字 1 的前进宽度。标点、空格、中文、地图专用图标和字距均沿用原路径。烘焙在物品模型或过场专用图集中的文字不变。
+- 使用 LWJGL 3.3.3 FreeType 按客户端参数离线加载，62 个字形均可渲染，前进宽度与地图位图一致。保留像素风格，8 倍采样不保证低 GUI 缩放下肉眼可见改善。待在副本比较英文聊天、任务书、NPC 对话的基线和换行，检查背包、主菜单和法术图标。未实测游戏内效果。

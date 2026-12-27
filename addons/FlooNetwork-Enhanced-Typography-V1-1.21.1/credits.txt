@@ -1,0 +1,11 @@
+Floo Text V1 - English letters and digits only. Converted from Faithful32xRegular.otf by Faithful Resource Pack. TrueType outline conversion, subset and advance adjustments for FlooNetwork. Modified font released under SIL OFL 1.1.
+https://raw.githubusercontent.com/Faithful-Resource-Pack/Branding/main/font/Faithful32xRegular.otf
+Faithful 32x font version 1, 14th January 2022
+Copyright (c) Faithful Resource Pack
+This font is distributing under the SIL Open Font License (http://scripts.sil.org/OFL)
+
+Credits:
+Original font made by Vattic
+Edited by DMgaming, Evorp, ZapPack and Pomi108
+Bold, semibold and italic font made by Pomi108
+TTF/OTF/WOFF conversion using the mcfonts Python module and FontForge done by Pomi108
