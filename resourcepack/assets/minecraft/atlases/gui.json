@@ -1,0 +1,208 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:unstitch",
+      "resource": "minecraft:gui/container/creative_inventory/tabs",
+      "divisor_x": 512,
+      "divisor_y": 512,
+      "regions": [
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_top_selected_1",
+          "x": 2,
+          "y": 64,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_top_selected_2",
+          "x": 2,
+          "y": 64,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_top_selected_3",
+          "x": 2,
+          "y": 64,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_top_selected_4",
+          "x": 2,
+          "y": 64,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_top_selected_5",
+          "x": 2,
+          "y": 64,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_top_selected_6",
+          "x": 2,
+          "y": 64,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_top_selected_7",
+          "x": 2,
+          "y": 64,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_top_unselected_1",
+          "x": 2,
+          "y": 0,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_top_unselected_2",
+          "x": 2,
+          "y": 0,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_top_unselected_3",
+          "x": 2,
+          "y": 0,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_top_unselected_4",
+          "x": 2,
+          "y": 0,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_top_unselected_5",
+          "x": 2,
+          "y": 0,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_top_unselected_6",
+          "x": 2,
+          "y": 0,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_top_unselected_7",
+          "x": 2,
+          "y": 0,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_bottom_selected_1",
+          "x": 4,
+          "y": 192,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_bottom_selected_2",
+          "x": 4,
+          "y": 192,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_bottom_selected_3",
+          "x": 4,
+          "y": 192,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_bottom_selected_4",
+          "x": 4,
+          "y": 192,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_bottom_selected_5",
+          "x": 4,
+          "y": 192,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_bottom_selected_6",
+          "x": 4,
+          "y": 192,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_bottom_selected_7",
+          "x": 4,
+          "y": 192,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_bottom_unselected_1",
+          "x": 4,
+          "y": 128,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_bottom_unselected_2",
+          "x": 4,
+          "y": 128,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_bottom_unselected_3",
+          "x": 4,
+          "y": 128,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_bottom_unselected_4",
+          "x": 4,
+          "y": 128,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_bottom_unselected_5",
+          "x": 4,
+          "y": 128,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_bottom_unselected_6",
+          "x": 4,
+          "y": 128,
+          "width": 52,
+          "height": 64
+        },
+        {
+          "sprite": "minecraft:container/creative_inventory/tab_bottom_unselected_7",
+          "x": 4,
+          "y": 128,
+          "width": 52,
+          "height": 64
+        }
+      ]
+    }
+  ]
+}
