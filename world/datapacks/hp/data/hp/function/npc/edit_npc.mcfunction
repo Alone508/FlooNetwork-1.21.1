@@ -189,7 +189,7 @@ execute as @s[tag=!isSneaking,tag=hasPressedF,scores={editStick=8}] as @e[tag=ho
 execute as @s[tag=!isSneaking,tag=hasPressedF,scores={editStick=8}] as @e[tag=hover,limit=1,tag=npc] store result entity @s ArmorItems[3].components."minecraft:custom_data".npcRotY int 1 run scoreboard players get @s npcRotY
 execute as @s[tag=!isSneaking,tag=hasPressedF,scores={editStick=8}] as @e[tag=hover,limit=1,tag=npc] store result entity @s ArmorItems[3].components."minecraft:custom_data".npcRotX int 1 run scoreboard players get @s npcRotX
 execute as @s[tag=!isSneaking,tag=hasPressedF,scores={editStick=8}] as @e[tag=hover,limit=1,tag=npc] run function hp:npc/update_npc
-execute as @s[tag=isSneaking,tag=hasPressedF,scores={editStick=8}] as @e[tag=hover,limit=1,tag=npc,tag=sitting] at @s as @e[tag=SittingNPC,limit=1,sort=nearest,distance=..1.5] at @p run tp @s ~ ~-0.15 ~ ~ ~
+execute as @s[tag=isSneaking,tag=hasPressedF,scores={editStick=8}] as @e[tag=hover,limit=1,tag=npc,tag=sitting] at @s as @e[tag=SittingNPC,limit=1,sort=nearest,distance=..1.5] at @p run tp @s ~ ~0.10 ~ ~ ~
 execute as @s[tag=isSneaking,tag=hasPressedF,scores={editStick=8}] as @e[tag=hover,limit=1,tag=npc,tag=!sitting] at @p[tag=activePlayer] run tp @s ~ ~ ~ ~ ~
 
 
